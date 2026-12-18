@@ -18,7 +18,7 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
   - OR: mở rộng từ khóa đồng nghĩa, ví dụ depression OR depressive symptoms.
   - NOT: loại trừ những chủ đề không phù hợp khi cần thiết.
 - Cơ sở dữ liệu: Google Scholar, PubMed, Semantic Scholar và Mendeley Data.
-- Thời gian tìm kiếm: từ ngày 15/9/
+- Thời gian tìm kiếm: từ ngày 15/9/2026.
 - Tiêu chí lựa chọn: ưu tiên nghiên cứu trên sinh viên hoặc người trẻ, có đánh giá triệu chứng trầm cảm bằng PHQ-9, DASS hoặc thang đo phù hợp; có thông tin về các yếu tố liên quan và phương pháp phân tích thống kê.
 
 **Công cụ AI đã dùng** (công cụ, mục đích; ghi vào prompts/)
