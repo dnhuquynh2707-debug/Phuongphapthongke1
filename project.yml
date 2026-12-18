@@ -1,11 +1,11 @@
 # Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
-title: "[ĐIỀN M1: tên đề tài]"
+title: "Phân tích mối liên hệ giữa các yếu tố nhân khẩu học và tâm lý – xã hội với mức độ triệu chứng trầm cảm ở sinh viên bằng hồi quy Logistic thứ bậc"
 milestone: M1            # mốc đang làm: M1, M2, M3, M4
 members:                 # mỗi thành viên một mục; thêm hoặc xoá cho đúng sĩ số
   - id: TV1
-    github: ""
+    github: "dnhuquynh2707-debug"
   - id: TV2
-    github: ""
-chapters: []             # chương giáo trình liên quan, ví dụ [3]
-data_type: ""            # synthetic | open | restricted
+    github: "nguyenthitham191286-sys"
+chapters: [3]             # chương giáo trình liên quan, ví dụ [3]
+data_type: "open"            # synthetic | open | restricted
 sharing: private         # private | public
