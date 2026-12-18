@@ -1,4 +1,4 @@
-# Phân tích các yếu tố ảnh hưởng tới triệu chứng trầm cảm ở sinh viên
+# Phân tích mối liên hệ giữa các yếu tố nhân khẩu học và tâm lý – xã hội với mức độ triệu chứng trầm cảm ở sinh viên bằng hồi quy Logistic thứ bậc
 
 ## 1. Mục tiêu dự án
 1.1. Bối cảnh bài toán y sinh
