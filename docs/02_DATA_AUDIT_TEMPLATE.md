@@ -13,7 +13,7 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Danh mục dữ liệu** (tệp, định dạng, dung lượng, số bản ghi, số biến)
 
-[Nhóm sử dụng một tệp dữ liệu chính:
+Nhóm sử dụng một tệp dữ liệu chính:
 
 | Thuộc tính | Thông tin |
 | :--- | :--- |
